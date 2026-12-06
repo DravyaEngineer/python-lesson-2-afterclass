@@ -1,0 +1,5 @@
+print("Welcome to the world of programming!")
+name=input("please enter your name: ")
+birthday=input("please enter your birthday: ")
+hobby=input("please enter your favourite hobby: ")
+print("\nHello", name,"\nYou were born on", birthday,"\nand your favourite hobby is ", hobby,)
